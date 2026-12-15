@@ -375,8 +375,11 @@ input[aria-invalid="true"],select[aria-invalid="true"]{border-color:var(--error)
 
   // Public, publishable key only. Row level security on the signup tables is
   // what protects the data (see supabase/migrations/006 and 007).
-  var SUPABASE_URL = window.SUPABASE_URL || "https://ishxbkgouqmaollnbdul.supabase.co";
-  var SUPABASE_ANON_KEY = window.SUPABASE_ANON_KEY || "sb_publishable_i4doC8kOnYhxLerADn35Ng_WjrwDGeV";
+  // The standalone StatNurse project is paused, so its REST host stopped
+  // resolving and every registration failed. These now go to the shared
+  // project, the one the website and CRM already use. Moved 2026-12-16.
+  var SUPABASE_URL = window.SUPABASE_URL || "https://hyqdbufdqjvirrytykvr.supabase.co";
+  var SUPABASE_ANON_KEY = window.SUPABASE_ANON_KEY || "sb_publishable_dPpA0S0E5oIARTEgCOHRUA_Rzk-57hq";
 
   function show(id, msg) {
     var el = document.getElementById(id);
